@@ -1,0 +1,6 @@
+{
+  "name": "CANARIA ESTATES — Volcanic & Oceanfront Villas",
+  "description": "Private architectural real estate portfolio showcasing volcanic and oceanfront luxury villas across Tenerife, Lanzarote, and Gran Canaria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
